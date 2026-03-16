@@ -1,0 +1,110 @@
+/* Map Styling */
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Numbered Marker Styling */
+.numbered-marker {
+  background-color: transparent;
+  border: none;
+}
+
+.marker-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 16px;
+  border: 3px solid white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: grab;
+  transition: all 0.2s ease;
+}
+
+.marker-number:hover {
+  background-color: #1d4ed8;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transform: scale(1.15);
+}
+
+.marker-number:active {
+  cursor: grabbing;
+}
+
+/* Stage Popup */
+.stage-popup {
+  padding: 4px;
+  min-width: 180px;
+}
+
+.stage-popup h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.stage-popup p {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Polyline (Verbindungslinie) */
+.leaflet-overlay-pane svg {
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.2));
+}
+
+/* Map Instruction */
+.map-instruction {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-size: 12px;
+  pointer-events: none;
+  z-index: 400;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .marker-number {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+    border-width: 2px;
+  }
+
+  .map-instruction {
+    bottom: 10px;
+    left: 10px;
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+}

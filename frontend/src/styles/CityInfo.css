@@ -1,0 +1,200 @@
+/* CityInfo Component Styling */
+
+.city-info {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+html.dark-mode .city-info {
+  background: #1e293b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.city-info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 8px;
+}
+
+.city-info-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  letter-spacing: -0.3px;
+}
+
+html.dark-mode .city-info-header h3 {
+  color: #f1f5f9;
+}
+
+.btn-back {
+  background: none;
+  border: 1px solid #d1d5db;
+  color: #6b7280;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btn-back:hover {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+  color: #1f2937;
+}
+
+html.dark-mode .btn-back {
+  border-color: #475569;
+  color: #cbd5e1;
+}
+
+html.dark-mode .btn-back:hover {
+  background-color: #334155;
+  border-color: #64748b;
+  color: #f1f5f9;
+}
+
+.city-info-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Flag Image */
+.info-flag {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.info-flag img {
+  max-width: 100%;
+  height: auto;
+  max-height: 80px;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+html.dark-mode .info-flag img {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Info Grid */
+.info-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px;
+  background-color: #f9fafb;
+  border-radius: 6px;
+  border-left: 3px solid #2563eb;
+}
+
+html.dark-mode .info-row {
+  background-color: #0f172a;
+  border-left-color: #3b82f6;
+}
+
+.info-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  min-width: 80px;
+  flex-shrink: 0;
+}
+
+html.dark-mode .info-label {
+  color: #9ca3af;
+}
+
+.info-value {
+  font-size: 12px;
+  font-weight: 500;
+  color: #1f2937;
+  text-align: right;
+  flex: 1;
+  word-break: break-word;
+}
+
+html.dark-mode .info-value {
+  color: #f1f5f9;
+}
+
+/* Loading/Error/Empty States */
+.loading,
+.error,
+.empty {
+  text-align: center;
+  padding: 24px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+.loading {
+  color: #0284c7;
+  background-color: #ecf0ff;
+}
+
+html.dark-mode .loading {
+  color: #93c5fd;
+  background-color: rgba(3, 102, 214, 0.1);
+}
+
+.error {
+  color: #dc2626;
+  background-color: #fecaca;
+}
+
+html.dark-mode .error {
+  color: #fca5a5;
+  background-color: rgba(220, 38, 38, 0.1);
+}
+
+.empty {
+  color: #6b7280;
+  background-color: #f3f4f6;
+}
+
+html.dark-mode .empty {
+  color: #9ca3af;
+  background-color: #1e293b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .city-info {
+    padding: 16px;
+  }
+
+  .city-info-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-back {
+    align-self: flex-end;
+  }
+
+  .info-row {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .info-value {
+    text-align: left;
+  }
+}
